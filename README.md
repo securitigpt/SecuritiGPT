@@ -69,3 +69,48 @@ SecuritiGPT is designed to support cybersecurity workflows across different use 
 - **Threat Awareness:** Examine suspicious messages and potential security indicators.
 - **Security Checks:** Access tools for different security assessment tasks.
 - **Security Assistance:** Get AI-assisted guidance for cybersecurity questions and workflows.
+
+
+---
+
+## Technology Overview
+
+SecuritiGPT is built around a modern application architecture.
+
+- **Frontend:** React, TypeScript
+- **Backend:** Python, FastAPI
+- **Database:** PostgreSQL
+- **AI Integration:** AI-powered cybersecurity assistance
+- **Interface:** Responsive web-based application
+
+---
+
+## Security & Privacy
+
+Security is an important part of the SecuritiGPT platform.
+
+- Designed with cybersecurity-focused workflows in mind.
+- Sensitive configuration and environment files should remain private.
+- API credentials and secrets should never be published in this repository.
+- Security issues should be reported responsibly.
+
+---
+
+## Roadmap
+
+Planned areas of development for SecuritiGPT:
+
+- [ ] Expand AI-powered cybersecurity capabilities.
+- [ ] Enhance security tools and analysis workflows.
+- [ ] Improve AI agent functionality.
+- [ ] Expand product documentation.
+- [ ] Continue improving user experience and platform usability.
+
+---
+
+## Official Links
+
+- **Website:** https://www.securitigpt.com/
+- **GitHub Repository:** https://github.com/securitigpt/SecuritiGPT
+
+
