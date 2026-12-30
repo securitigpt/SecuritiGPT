@@ -114,3 +114,25 @@ Planned areas of development for SecuritiGPT:
 - **GitHub Repository:** https://github.com/securitigpt/SecuritiGPT
 
 
+---
+
+## Documentation & Community
+
+Explore the SecuritiGPT documentation and project resources.
+
+- [Product Documentation](docs/README.md)
+- [Frequently Asked Questions](docs/FAQ.md)
+- [Product Vision](docs/PRODUCT-VISION.md)
+- [Product Roadmap](roadmap/README.md)
+- [Changelog](CHANGELOG.md)
+- [Security Policy](security/SECURITY.md)
+- [Contributing Guidelines](CONTRIBUTING.md)
+
+## Feedback & Support
+
+Have an idea or found an issue?
+
+- [Request a Feature](../../issues/new?template=feature_request.md)
+- [Report a Bug](../../issues/new?template=bug_report.md)
+
+Visit our [Official Website](https://www.securitigpt.com/).
