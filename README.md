@@ -1,16 +1,18 @@
-## Hi there 👋
+# SecuritiGPT
 
-<!--
-**securitigpt/SecuritiGPT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+\<p align="center">
+&#x20; \<strong>AI-Powered Cybersecurity Assistant\</strong>
+\</p>
 
-Here are some ideas to get you started:
+\<p align="center">   Intelligent Security Analysis. Smarter Protection. One Platform. \</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+\<p align="center">   \<a href="[https://www.securitigpt.com](https://www.securitigpt.com)">Website\</a> •   \<a href="#features">Features\</a> •   \<a href="#documentation">Documentation\</a> •   \<a href="#security">Security\</a> \</p>
+
+---
+
+\<p align="center">
+&#x20; \*\*Your Intelligent Partner in Cybersecurity\*\*
+\</p>
+
+SecuritiGPT is an AI-powered cybersecurity platform designed to help users understand security threats, analyze suspicious activity, and access intelligent security capabilities through a unified interface.
+
