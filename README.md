@@ -57,3 +57,15 @@ Specialized AI-assisted workflows for cybersecurity tasks.
 
 ### User Dashboard
 A unified workspace for accessing conversations, security capabilities, account features, and platform activity.
+
+---
+
+## Use Cases
+
+SecuritiGPT is designed to support cybersecurity workflows across different use cases:
+
+- **Security Learning:** Understand cybersecurity concepts and security-related topics.
+- **Log Investigation:** Review and understand security logs with AI-assisted analysis.
+- **Threat Awareness:** Examine suspicious messages and potential security indicators.
+- **Security Checks:** Access tools for different security assessment tasks.
+- **Security Assistance:** Get AI-assisted guidance for cybersecurity questions and workflows.
