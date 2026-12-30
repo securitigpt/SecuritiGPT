@@ -1,5 +1,9 @@
 # SecuritiGPT
 
+<p align="center">
+  <img src="assets/images/securitigpt-banner.png" alt="SecuritiGPT - AI-Powered Cybersecurity Assistant" width="100%">
+</p>
+
 \<p align="center">
 &#x20; \<strong>AI-Powered Cybersecurity Assistant\</strong>
 \</p>
